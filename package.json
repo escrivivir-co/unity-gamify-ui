@@ -1,0 +1,42 @@
+{
+  "name": "unity-alephscript-sdk",
+  "version": "0.1.0",
+  "description": "Unity WebGL AlephScript SDK with Angular player UI",
+  "main": "dist/index.js",
+  "files": [
+    "dist/**/*",
+    "packages/unity-gamify-ui/dist/**/*",
+    "scripts/**/*",
+    "README.md",
+    "iteration_unity_001.md"
+  ],
+  "scripts": {
+    "build": "npm run build:webapp",
+    "build:webapp": "cd packages/unity-gamify-ui && npm run build",
+    "build:package": "npm run build && npm pack",
+    "postinstall": "node scripts/postinstall.cjs || echo 'Unity AlephScript SDK postinstall completed'",
+    "test": "cd packages/unity-gamify-ui && npm test"
+  },
+  "keywords": [
+    "unity",
+    "webgl", 
+    "angular",
+    "alephscript",
+    "gamification-ui",
+    "socket.io",
+    "sdk"
+  ],
+  "author": "escrivivir-co",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/escrivivir-co/unity-alephscript-sdk"
+  },
+  "peerDependencies": {
+    "express": "^4.18.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

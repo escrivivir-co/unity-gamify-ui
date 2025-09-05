@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../../unity-gamify-ui/unity-gamify-ui/out-tsc/app",
+    "types": []
+  },
+  "files": [
+    "../../../unity-gamify-ui/unity-gamify-ui/src/main.ts"
+  ],
+  "include": [
+    "../../../unity-gamify-ui/unity-gamify-ui/src/**/*.d.ts"
+  ]
+}
